@@ -1,5 +1,6 @@
-import pg from "pg";
 import { readFileSync } from "node:fs";
+import pg from "pg";
+
 const options = {
 	host: process.env.COMPOSE_DB === "yes" ? "db" : "127.0.0.1",
 	port: process.env.COMPOSE_DB === "yes" ? 5432 : 55432,
@@ -19,12 +20,12 @@ export async function migrate() {
 			if (
 				!(
 					await admin.query("select 1 from pg_database where datname=$1", [
-						"box_" + name,
+						`box_${name}`,
 					])
 				).rowCount
 			)
-				await admin.query("create database box_" + name);
-			await pool.query(readFileSync("migrations/001_" + name + ".sql", "utf8"));
+				await admin.query(`create database box_${name}`);
+			await pool.query(readFileSync(`migrations/001_${name}.sql`, "utf8"));
 		}
 	} finally {
 		await admin.end();

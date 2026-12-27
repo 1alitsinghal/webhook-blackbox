@@ -140,7 +140,7 @@ where id=$1 and gen=$2 and state='leased' and due>clock_timestamp()`,
 				status || null,
 				outcome,
 				!result.rowCount,
-				status === 200 ? null : status ? "HTTP " + status : "no reply",
+				status === 200 ? null : status ? `HTTP ${status}` : "no reply",
 			],
 		);
 		return !!result.rowCount;

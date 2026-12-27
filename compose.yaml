@@ -1,0 +1,26 @@
+name: webhook-blackbox-demo
+services:
+  db:
+    image: postgres:17.5-bookworm
+    environment:
+      POSTGRES_PASSWORD: local-demo
+    volumes:
+      - demo:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "postgres", "-h", "127.0.0.1"]
+      interval: 1s
+      retries: 30
+    networks: [lab]
+  app:
+    build: .
+    environment:
+      COMPOSE_DB: "yes"
+    depends_on:
+      db:
+        condition: service_healthy
+    networks: [lab]
+networks:
+  lab:
+    internal: true
+volumes:
+  demo:
