@@ -1,0 +1,23 @@
+{
+	"name": "webhook-blackbox",
+	"version": "0.1.0",
+	"private": true,
+	"license": "UNLICENSED",
+	"type": "module",
+	"scripts": {
+		"demo": "node run.ts demo",
+		"test": "node --test unit.ts && node run.ts small",
+		"stress": "node run.ts stress",
+		"lint": "biome lint *.ts",
+		"check": "tsc --noEmit"
+	},
+	"dependencies": {
+		"pg": "8.16.3"
+	},
+	"devDependencies": {
+		"@biomejs/biome": "2.2.4",
+		"@types/node": "24.5.2",
+		"@types/pg": "8.15.5",
+		"typescript": "5.9.3"
+	}
+}
