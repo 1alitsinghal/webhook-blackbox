@@ -1,0 +1,27 @@
+ack naive f13ea823-af7d-4a65-b22c-9464f66b8898
+Sender 1 no reply  | Receiver effects 1
+Sender 2 200  | Receiver effects 2
+ack safe af6c674b-c646-4337-a8c6-7da0b88e7fdb
+Sender 1 no reply  | Receiver effects 1
+Sender 2 200  | Receiver effects 1
+lost naive a18b0ca7-872c-41c5-8752-c5e408d8f928
+Sender 1 no reply  | Receiver effects 0
+Sender 2 200  | Receiver effects 1
+lost safe 1d35808b-ccfb-438d-b2ee-a905f7407143
+Sender 1 no reply  | Receiver effects 0
+Sender 2 200  | Receiver effects 1
+{
+  accepted: 4,
+  deliveries: 4,
+  done: 4,
+  pending: 0,
+  unknown: 0,
+  dead: 0,
+  uniqueEffects: 4,
+  duplicates: 1,
+  attempts: 8,
+  stale: 0,
+  receipts: 2,
+  replays: 0,
+  ambiguousAttempts: 4
+}

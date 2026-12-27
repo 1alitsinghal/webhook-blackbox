@@ -1,0 +1,78 @@
+[
+  {
+    "fault": "ack",
+    "target": "naive",
+    "id": "f13ea823-af7d-4a65-b22c-9464f66b8898",
+    "steps": [
+      {
+        "gen": 1,
+        "status": null,
+        "outcome": "unknown",
+        "effects": 1
+      },
+      {
+        "gen": 2,
+        "status": 200,
+        "outcome": "done",
+        "effects": 2
+      }
+    ]
+  },
+  {
+    "fault": "ack",
+    "target": "safe",
+    "id": "af6c674b-c646-4337-a8c6-7da0b88e7fdb",
+    "steps": [
+      {
+        "gen": 1,
+        "status": null,
+        "outcome": "unknown",
+        "effects": 1
+      },
+      {
+        "gen": 2,
+        "status": 200,
+        "outcome": "done",
+        "effects": 1
+      }
+    ]
+  },
+  {
+    "fault": "lost",
+    "target": "naive",
+    "id": "a18b0ca7-872c-41c5-8752-c5e408d8f928",
+    "steps": [
+      {
+        "gen": 1,
+        "status": null,
+        "outcome": "unknown",
+        "effects": 0
+      },
+      {
+        "gen": 2,
+        "status": 200,
+        "outcome": "done",
+        "effects": 1
+      }
+    ]
+  },
+  {
+    "fault": "lost",
+    "target": "safe",
+    "id": "1d35808b-ccfb-438d-b2ee-a905f7407143",
+    "steps": [
+      {
+        "gen": 1,
+        "status": null,
+        "outcome": "unknown",
+        "effects": 0
+      },
+      {
+        "gen": 2,
+        "status": 200,
+        "outcome": "done",
+        "effects": 1
+      }
+    ]
+  }
+]
